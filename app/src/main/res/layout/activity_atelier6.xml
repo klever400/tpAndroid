@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Atelier6">
+
+
+    <TextView
+        android:id="@+id/textView9"
+        android:layout_width="340dp"
+        android:layout_height="101dp"
+        android:layout_marginTop="110dp"
+        android:fontFamily="@font/andada"
+        android:lineSpacingExtra="5sp"
+        android:text="Découvre les chiffres en audio. Clique sur une image pour écouter la prononciation."
+        android:textAlignment="center"
+        android:textColor="#333232"
+        android:textSize="19sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.494"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/img_c0"
+        android:layout_width="72dp"
+        android:layout_height="110dp"
+        android:layout_marginTop="25dp"
+        android:background="@drawable/bordure_chiffre"
+
+        android:padding="5dp"
+        android:scaleType="fitXY"
+
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.498"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/img_c8"
+        app:srcCompat="@drawable/i0" />
+
+    <ImageView
+        android:id="@+id/img_c9"
+        android:layout_width="72dp"
+        android:layout_height="110dp"
+        android:background="@drawable/bordure_chiffre"
+
+        android:padding="5dp"
+        android:scaleType="fitXY"
+
+        app:layout_constraintBottom_toBottomOf="@+id/img_c8"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/img_c8"
+        app:srcCompat="@drawable/i9" />
+
+    <ImageView
+        android:id="@+id/img_c8"
+        android:layout_width="72dp"
+        android:layout_height="110dp"
+        android:background="@drawable/bordure_chiffre"
+
+        android:padding="5dp"
+        android:scaleType="fitXY"
+
+        app:layout_constraintBottom_toBottomOf="@+id/img_c7"
+        app:layout_constraintEnd_toStartOf="@+id/img_c9"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/img_c7"
+        app:srcCompat="@drawable/i8" />
+
+    <ImageView
+        android:id="@+id/img_c7"
+        android:layout_width="72dp"
+        android:layout_height="110dp"
+        android:layout_marginTop="25dp"
+        android:background="@drawable/bordure_chiffre"
+
+        android:padding="5dp"
+        android:scaleType="fitXY"
+
+        app:layout_constraintEnd_toStartOf="@+id/img_c8"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/img_c4"
+        app:srcCompat="@drawable/i7" />
+
+    <ImageView
+        android:id="@+id/img_c4"
+        android:layout_width="72dp"
+        android:layout_height="110dp"
+        android:layout_marginTop="25dp"
+        android:background="@drawable/bordure_chiffre"
+
+        android:padding="5dp"
+        android:scaleType="fitXY"
+
+        app:layout_constraintEnd_toStartOf="@+id/img_c5"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/img_c1"
+        app:srcCompat="@drawable/i4" />
+
+    <ImageView
+        android:id="@+id/img_c3"
+        android:layout_width="72dp"
+        android:layout_height="110dp"
+        android:background="@drawable/bordure_chiffre"
+
+        android:padding="5dp"
+        android:scaleType="fitXY"
+
+        app:layout_constraintBottom_toBottomOf="@+id/img_c2"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/img_c2"
+        app:srcCompat="@drawable/i3" />
+
+    <ImageView
+        android:id="@+id/img_c6"
+        android:layout_width="72dp"
+        android:layout_height="110dp"
+        android:background="@drawable/bordure_chiffre"
+
+        android:padding="5dp"
+        android:scaleType="fitXY"
+
+        app:layout_constraintBottom_toBottomOf="@+id/img_c5"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/img_c5"
+        app:srcCompat="@drawable/i6" />
+
+    <ImageView
+        android:id="@+id/img_c2"
+        android:layout_width="72dp"
+        android:layout_height="110dp"
+        android:background="@drawable/bordure_chiffre"
+
+        android:padding="5dp"
+        android:scaleType="fitXY"
+
+        app:layout_constraintBottom_toBottomOf="@+id/img_c1"
+        app:layout_constraintEnd_toStartOf="@+id/img_c3"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/img_c1"
+        app:srcCompat="@drawable/i2" />
+
+    <ImageView
+        android:id="@+id/img_c5"
+        android:layout_width="72dp"
+        android:layout_height="110dp"
+        android:background="@drawable/bordure_chiffre"
+
+        android:padding="5dp"
+        android:scaleType="fitXY"
+
+        app:layout_constraintBottom_toBottomOf="@+id/img_c4"
+        app:layout_constraintEnd_toStartOf="@+id/img_c6"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/img_c4"
+        app:srcCompat="@drawable/i5" />
+
+    <ImageView
+        android:id="@+id/img_c1"
+        android:layout_width="72dp"
+        android:layout_height="110dp"
+        android:layout_marginTop="30dp"
+
+        android:background="@drawable/bordure_chiffre"
+        android:padding="5dp"
+
+        android:scaleType="fitXY"
+        app:layout_constraintEnd_toStartOf="@+id/img_c2"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView9"
+        app:srcCompat="@drawable/i1" />
+
+    <ImageView
+        android:id="@+id/btn_home6"
+        android:layout_width="62dp"
+        android:layout_height="53dp"
+        android:layout_marginStart="5dp"
+        android:layout_marginTop="16dp"
+        android:src="@drawable/home"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.043"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

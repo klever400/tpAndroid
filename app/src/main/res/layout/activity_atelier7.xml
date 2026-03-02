@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Atelier7">
+
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/img_elephant7"
+        android:layout_width="170dp"
+        android:layout_height="125dp"
+        android:scaleType="centerCrop"
+
+        app:shapeAppearanceOverlay="@style/RoundedCorners"
+
+        app:layout_constraintBottom_toBottomOf="@+id/img_baleine7"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/img_baleine7"
+        app:layout_constraintTop_toTopOf="@+id/img_baleine7"
+        app:layout_constraintVertical_bias="0.0"
+        app:srcCompat="@drawable/elephant" />
+
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/img_chat7"
+        android:layout_width="170dp"
+        android:layout_height="125dp"
+
+        app:shapeAppearanceOverlay="@style/RoundedCorners"
+
+        android:layout_marginTop="30dp"
+        android:scaleType="centerCrop"
+        app:layout_constraintEnd_toStartOf="@+id/img_chien7"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView7"
+        app:srcCompat="@drawable/chat11" />
+
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/img_chien7"
+        android:layout_width="170dp"
+        android:layout_height="125dp"
+        android:scaleType="centerCrop"
+
+        app:shapeAppearanceOverlay="@style/RoundedCorners"
+
+        app:layout_constraintBottom_toBottomOf="@+id/img_chat7"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/img_chat7"
+        app:layout_constraintTop_toTopOf="@+id/img_chat7"
+        app:layout_constraintVertical_bias="0.0"
+        app:srcCompat="@drawable/chien" />
+
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/img_baleine7"
+        android:layout_width="170dp"
+        android:layout_height="125dp"
+
+        app:shapeAppearanceOverlay="@style/RoundedCorners"
+
+        android:layout_marginTop="30dp"
+        android:scaleType="centerCrop"
+        app:layout_constraintEnd_toStartOf="@+id/img_elephant7"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/img_chat7"
+        app:srcCompat="@drawable/baleine" />
+
+    <ImageView
+        android:id="@+id/btn_home7"
+        android:layout_width="62dp"
+        android:layout_height="53dp"
+        android:layout_marginStart="5dp"
+        android:layout_marginTop="16dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.043"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/home" />
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="250dp"
+        android:layout_height="109dp"
+        android:layout_marginStart="40dp"
+        android:layout_marginTop="68dp"
+        android:scaleType="fitCenter"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.43"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/wiki" />
+
+    <TextView
+        android:id="@+id/textView5"
+        android:layout_width="340dp"
+        android:layout_height="101dp"
+        android:layout_marginTop="30dp"
+        android:fontFamily="@font/andada"
+        android:lineSpacingExtra="5sp"
+        android:text="Explorez le monde fascinant des animaux. De la faune sauvage à nos compagnons domestiques, apprenez tout ce qu'il faut savoir sur vos espèces préférées."
+        android:textAlignment="center"
+        android:textColor="#333232"
+        android:textSize="16sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/imageView" />
+
+    <TextView
+        android:id="@+id/textView7"
+        android:layout_width="340dp"
+        android:layout_height="51dp"
+        android:layout_marginTop="10dp"
+        android:fontFamily="@font/andada"
+        android:lineSpacingExtra="5sp"
+        android:text="Sélectionnez un animal pour découvrir sa description détaillée et le voir en vidéo."
+        android:textAlignment="center"
+        android:textSize="16sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView5" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

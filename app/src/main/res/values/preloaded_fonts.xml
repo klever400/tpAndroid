@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="preloaded_fonts" translatable="false">
+        <item>@font/advent_pro_thin</item>
+        <item>@font/alatsi</item>
+        <item>@font/allerta_stencil</item>
+        <item>@font/andada</item>
+        <item>@font/biorhyme_medium</item>
+        <item>@font/nosifer</item>
+        <item>@font/rufina_bold</item>
+    </array>
+</resources>
